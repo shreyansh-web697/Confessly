@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#100b1c">
+    <meta name="description" content="Confessly - Share your thoughts anonymously and privately.">
+
+    <title>Confessly | Your Secret Space</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="logo">💜</div>
+
+            <h1>Confessly</h1>
+
+            <p class="tagline">
+                Your thoughts. Your secrets. Your space.
+            </p>
+        </header>
+
+
+        <section class="confession-card">
+
+            <div class="card-heading">
+                <h2>Share Your Confession</h2>
+
+                <p>
+                    Let it out. Your words will be delivered privately.
+                </p>
+            </div>
+
+
+            <form id="confessionForm">
+
+                <!-- Name -->
+                <div class="form-group">
+
+                    <label for="name">
+                        Your Name <span>*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        maxlength="60"
+                        autocomplete="off"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Confession -->
+                <div class="form-group">
+
+                    <label for="message">
+                        Your Confession <span>*</span>
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Write whatever is on your mind..."
+                        maxlength="3000"
+                        rows="7"
+                        required
+                    ></textarea>
+
+                    <div class="character-counter">
+                        <span id="charCount">0/3000</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Hidden anti-spam field -->
+                <div class="honeypot" aria-hidden="true">
+                    <label for="website">Website</label>
+
+                    <input
+                        type="text"
+                        id="website"
+                        name="website"
+                        tabindex="-1"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <!-- Submit button -->
+                <button
+                    type="submit"
+                    id="submitBtn"
+                    class="submit-btn"
+                >
+                    <span id="buttonText">Send Confession</span>
+                    <span id="buttonIcon">💜</span>
+                </button>
+
+
+                <!-- Status message -->
+                <div
+                    id="formStatus"
+                    class="form-status"
+                    role="status"
+                    aria-live="polite"
+                    style="display: none;"
+                ></div>
+
+            </form>
+
+        </section>
+
+
+        <footer class="footer">
+            <p>Made with 💜 using Confessly</p>
+            <p class="footer-subtitle">A safe space for your thoughts.</p>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
